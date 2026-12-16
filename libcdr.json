@@ -1,0 +1,43 @@
+{
+    "name": "libcdr",
+    "version": "1.0.0",
+    "description": "CorelDRAW decoder",
+    "filters": [
+        "cdrdec"
+    ],
+    "help": "This filter draws the first page of CorelDRAW documents (CDR, CDT) and exchange files (CMX) using libcdr: shapes, texts with substitute fonts, pictures, pattern and fountain fills.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/libcdr",
+    "projects": [
+        "gpac",
+        "libcdr"
+    ],
+    "filter_source": {
+        "cdrdec": "dec_cdr.c"
+    },
+    "extension": {
+        "cdr": "img",
+        "cdt": "img",
+        "cmx": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "CorelDRAW files, a proprietary format read by the Document Liberation Project's libcdr (MPL-2.0), from reverse engineering",
+        "checked": "2026-12-16"
+    }
+}
